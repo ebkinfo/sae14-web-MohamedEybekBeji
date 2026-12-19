@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Adapte la largeur de la page à l'écran (PC, tablette, téléphone) et fixe le zoom à 100 % -->
+    <title>My CV - Mohamed Eybek Beji</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top" class="page-cv">
+    <header>
+        <nav>
+            <ul id="menu">
+                <li><a href="index.html" class="actif">My CV</a></li>
+                <li><a href="interests.html">My Interests</a></li>
+                <li><a href="books-films.html">Books & Films</a></li>
+                <li><a href="town.html">My Town</a></li>
+                <li><a href="iut.html">The IUT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="cv-cadre">
+            <section class="cv-left" id="contact">
+                <img src="pdpebk.png" alt="pfp of me" width="140" height="140" class="photo-profil">
+                <h2>Personal details</h2>
+                <p>18 years old<br>Coignières (78310)</p>
+                <address>
+                    <!-- rel = "noopener",empêche la page ouverte dans le nouvel onglet d'accéder à l'onglet d'origine (sécurité tabnabbing) -->
+                    <a href="https://www.linkedin.com/in/mohamed-eybek-beji-80323b32b" target="_blank" rel="noopener">LinkedIn</a><br>
+                    <a href="https://www.root-me.org/eybk-08" target="_blank" rel="noopener">Root-Me (eybk-08)</a>
+                </address>
+
+                <h2>Languages</h2>
+                <ul>
+                    <li>French (native)</li>
+                    <li>English (intermediate)</li>
+                </ul>
+
+                <h2>Skills</h2>
+                <ul>
+                    <li>Networks: VLAN, routing, OSPF, NAT/PAT, ACL, VoIP</li>
+                    <li>Linux: basic CLI, VirtualBox (Debian 13, Kali), SSH</li>
+                    <li>Code: basic Python (Scapy), HTML5, CSS3</li>
+                </ul>
+            </section>
+
+            <section class="cv-right">
+                <h1>Mohamed Eybek Beji</h1>
+                <p>Student in Networks & Telecommunications (Cybersecurity track) - Seeking a 2027-2028 apprenticeship in cybersecurity or network administration.</p>
+
+                <section id="education">
+                    <h2>Educational background</h2>
+                    <ol>
+                        <li><strong>2026-2027:</strong> BUT R&T (1st year), <a href="https://www.iut-velizy-rambouillet.uvsq.fr/" target="_blank" rel="noopener">IUT of Vélizy</a> (UVSQ)</li>
+                        <li><strong>2026:</strong> General Baccalauréat with honours</li>
+                    </ol>
+                </section>
+
+                <section id="experience">
+                    <h2>Work experience</h2>
+                    <ul>
+                        <li><strong>2025 & 2026:</strong> 1-day CTF participant (École 2600)</li>
+                        <li><strong>2023:</strong> 2-week discovery internship at Ericsson France (mobile telecoms)</li>
+                    </ul>
+                </section>
+
+                <section id="projects">
+                    <h2>Projects table</h2>
+                    <table>
+                        <!-- Légende qui donne un titre au tableau -->
+                        <caption>Summary of projects</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Project</th>
+                                <th scope="col">Year</th>
+                                <th scope="col">Tools</th>
+                                <th scope="col">Details</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Corps du tableau : regroupe les lignes de données -->
+                            <tr>
+                                <td>SAE 12</td>
+                                <td>2026</td>
+                                <td>Packet Tracer</td>
+                                <td>Network & VoIP</td>
+                            </tr>
+                            <tr>
+                                <td>SAE 14</td>
+                                <td>2026</td>
+                                <td>HTML5, CSS3</td>
+                                <td>Personal website</td>
+                            </tr>
+                            <tr>
+                                <td>Root-Me</td>
+                                <td>2025-2026</td>
+                                <td>Kali, Wireshark</td>
+                                <td>Small challenges</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <p><a href="#top">Back to top</a></p>
+    </footer>
+</body>
+</html>

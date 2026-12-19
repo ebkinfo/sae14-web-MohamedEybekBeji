@@ -1,0 +1,335 @@
+/* Mon style pour la SAE 14 (base des TP CSS) */
+body {
+    font-family: Arial, sans-serif; /* police du TP */
+    font-size: 1rem;
+    line-height: 1.5;
+    margin: 0;
+    padding: 0;
+    color: #1d2624;
+    background-color: #edf3f0;
+}
+
+/* Fond différent selon la page */
+.page-cv { background-color: #edf3f0; }
+.page-interests { background-color: #fbf0e6; }
+.page-books { background-color: #f5efe4; }
+.page-town { background-color: #e8f4f2; }
+.page-iut { background-color: #eef0f7; }
+
+/* Menu en haut (inspiré du TP liste + boutons) */
+header {
+    background-color: #16423b;
+    padding: 12px;
+}
+
+#menu {
+    list-style-type: none; /* enlève les puces comme au TP */
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+#menu li {
+    display: inline-block;
+    margin: 3px;
+}
+
+#menu a {
+    display: inline-block;
+    padding: 8px 14px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.2s ease;
+}
+
+#menu a:hover {
+    background-color: #2a7b6f;
+}
+
+#menu a:active {
+    background-color: #d97742;
+}
+
+#menu a:focus {
+    outline: 2px solid #f4d58d;
+}
+
+#menu .actif {
+    background-color: #2a7b6f; /* page en cours */
+}
+
+main {
+    max-width: 960px;
+    margin: 24px auto;
+    padding: 0 14px;
+}
+
+/* CV en 2 colonnes avec flexbox (TP) */
+.cv-cadre {
+    display: flex;
+    background-color: #ffffff;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+.cv-left {
+    width: 32%;
+    background-color: #16423b;
+    color: #f3f7f5;
+    padding: 22px 18px;
+}
+
+.cv-left h2 {
+    font-size: 1.05rem;
+    border-bottom: 1px solid #6a9c92;
+    padding-bottom: 5px;
+    margin-top: 20px;
+    color: #ffffff;
+}
+
+.cv-left a {
+    color: #b7e4c7;
+}
+
+.cv-right {
+    width: 68%;
+    padding: 24px 28px;
+}
+
+.cv-right h1 {
+    margin: 0;
+    font-size: 2rem;
+    color: #16423b;
+}
+
+.cv-right h2 {
+    font-size: 1.25rem;
+    color: #2a7b6f;
+    border-bottom: 2px solid #2a7b6f;
+    padding-bottom: 4px;
+    margin-top: 22px;
+}
+
+.photo-profil {
+    display: block;
+    margin: 0 auto 14px auto;
+    border-radius: 50%; /* photo ronde */
+    border: 3px solid #ffffff;
+}
+
+/* Titres et blocs des autres pages */
+.title-page,
+.titre-page {
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.title-page h1,
+.titre-page h1 {
+    margin: 0;
+    color: #16423b;
+    font-size: 1.9rem;
+}
+
+.card,
+.carte {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.gradient-card {
+    background: linear-gradient(120deg, #ffe5d9, #f4a261);
+    color: #1f2421;
+    padding: 20px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.card h2,
+.carte h2,
+.gradient-card h2 {
+    margin-top: 0;
+    color: #16423b;
+}
+
+blockquote {
+    border-left: 4px solid #2a7b6f; /* style citation du TP */
+    padding-left: 12px;
+    margin: 14px 0;
+    font-style: italic;
+}
+
+/* Tableau du CV */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+caption {
+    text-align: left;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+th,
+td {
+    border: 1px solid #cbd5e1;
+    padding: 8px;
+    text-align: left;
+}
+
+thead th {
+    background-color: #16423b;
+    color: #ffffff;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+video,
+audio {
+    width: 100%;
+    max-width: 720px;
+    display: block;
+    margin: 10px auto;
+}
+
+/* Page My Town : centrage et carte */
+.page-town .carte {
+    text-align: center;
+}
+
+.page-town .carte h2 {
+    text-align: center;
+}
+
+.page-town img[usemap] {
+    display: block;
+    margin: 12px auto 0 auto;
+    width: 600px;
+    height: 414px; /* taille réelle affichée dans l'inspecteur */
+    max-width: none;
+}
+
+/* Box "My favorite place" (flexbox du TP) */
+.page-town .fav-places {
+    text-align: left;
+}
+
+.fav-places h2 {
+    text-align: center;
+}
+
+.place-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid #cbd5e1;
+}
+
+.place-item img {
+    width: 260px;
+    height: 180px;
+    border-radius: 6px;
+}
+
+.place-text h3 {
+    margin: 0 0 6px 0;
+    color: #16423b;
+    font-size: 1.15rem;
+}
+
+.place-text p {
+    margin: 0;
+}
+
+/* Page Interests : titre et intro vidéo centrés */
+.page-interests .gradient-card h2,
+.page-interests .gradient-card p {
+    text-align: center;
+}
+
+/* Page IUT : titre et vidéo centrés */
+.page-iut .card h2 {
+    text-align: center;
+}
+
+.page-iut .card iframe {
+    display: block;
+    margin: 14px auto 0 auto;
+}
+
+/* Page Books & Films */
+.page-books .card h2 {
+    text-align: center;
+}
+
+.page-books .card img {
+    display: block;
+    margin: 12px auto;
+    width: 220px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Footer et bouton Back to top */
+footer {
+    text-align: center;
+    padding: 18px;
+    font-size: 0.9rem;
+    color: #475569;
+}
+
+footer a {
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #16423b;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+    transition: background-color 0.2s ease;
+}
+
+footer a:hover {
+    background-color: #2a7b6f;
+}
+
+/* Adaptation petit écran */
+@media (max-width: 760px) {
+    .cv-cadre {
+        flex-direction: column;
+    }
+
+    .cv-left,
+    .cv-right {
+        width: auto;
+    }
+
+    .page-town img[usemap] {
+        width: 100%;
+        height: auto;
+        max-width: 100%;
+    }
+
+    .place-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .place-item img {
+        width: 100%;
+        height: auto;
+    }
+}
