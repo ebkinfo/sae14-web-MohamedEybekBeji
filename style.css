@@ -259,6 +259,12 @@ audio {
     text-align: center;
 }
 
+.page-interests .gradient-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
 .page-interests .gradient-card iframe {
     display: block;
     margin: 14px auto 0 auto;
