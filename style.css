@@ -1,4 +1,4 @@
-/* Mon style pour la SAE 14 (base des TP CSS) */
+/* Mon style pour la SAE 14 (aidé grace à des forums et la documentation sur google ainsi que les TP) */
 body {
     font-family: Arial, sans-serif; /* police du TP */
     font-size: 1rem;
@@ -13,7 +13,7 @@ body {
 .page-cv { background-color: #edf3f0; }
 .page-interests { background-color: #fbf0e6; }
 .page-books { background-color: #f5efe4; }
-.page-town { background-color: #e8f4f2; }
+.page-town { background-color: #e8f4f2 }
 .page-iut { background-color: #eef0f7; }
 
 /* Menu en haut (inspiré du TP liste + boutons) */
@@ -23,7 +23,7 @@ header {
 }
 
 #menu {
-    list-style-type: none; /* enlève les puces comme au TP */
+    list-style-type: none; /* enlève les puces */
     margin: 0;
     padding: 0;
     text-align: center;
@@ -66,7 +66,7 @@ main {
     padding: 0 14px;
 }
 
-/* CV en 2 colonnes avec flexbox (TP) */
+/* CV en 2 colonnes aidé grace au tp */
 .cv-cadre {
     display: flex;
     background-color: #ffffff;
@@ -129,7 +129,7 @@ main {
 .titre-page h1 {
     margin: 0;
     color: #16423b;
-    font-size: 1.9rem;
+    font-size: 1.9rem
 }
 
 .card,
@@ -142,7 +142,7 @@ main {
 }
 
 .gradient-card {
-    background: linear-gradient(120deg, #ffe5d9, #f4a261);
+    background: linear-gradient(120deg, #ffe5d9, #f4a261); /*Crée un dégradé */
     color: #1f2421;
     padding: 20px;
     margin-bottom: 18px;
@@ -158,7 +158,7 @@ main {
 }
 
 blockquote {
-    border-left: 4px solid #2a7b6f; /* style citation du TP */
+    border-left: 4px solid #2a7b6f; /* Aidé grace à des forums */
     padding-left: 12px;
     margin: 14px 0;
     font-style: italic;
@@ -215,7 +215,7 @@ audio {
     display: block;
     margin: 12px auto 0 auto;
     width: 600px;
-    height: 414px; /* taille réelle affichée dans l'inspecteur */
+    height: 414px; 
     max-width: none;
 }
 
@@ -306,7 +306,7 @@ footer a:hover {
     background-color: #2a7b6f;
 }
 
-/* Adaptation petit écran */
+/* Adaptation petit écran ajouté en plus après documentation sur google ! */
 @media (max-width: 760px) {
     .cv-cadre {
         flex-direction: column;
