@@ -1,6 +1,6 @@
 /* Mon style pour la SAE 14 (aidé grace à des forums et la documentation sur google ainsi que les TP) */
 body {
-    font-family: Arial, sans-serif; /* police du TP */
+    font-family: Arial, sans-serif; /* police */
     font-size: 1rem;
     line-height: 1.5;
     margin: 0;
@@ -219,7 +219,7 @@ audio {
     max-width: none;
 }
 
-/* Box "My favorite place" (flexbox du TP) */
+/* Box "My favorite place" */
 .page-town .fav-places {
     text-align: left;
 }
