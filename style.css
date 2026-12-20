@@ -272,18 +272,6 @@ audio {
     border-radius: 8px;
 }
 
-.page-interests .short-wrapper {
-    max-width: 360px;
-    aspect-ratio: 9 / 16;
-    margin: 14px auto 0 auto;
-}
-
-.page-interests .short-wrapper iframe {
-    width: 100%;
-    height: 100%;
-    margin: 0;
-}
-
 /* Page IUT : titre et vidéo centrés */
 .page-iut .card h2 {
     text-align: center;
